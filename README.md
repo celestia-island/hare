@@ -2,7 +2,7 @@
 
 <h1 align="center">Hare</h1>
 
-<p align="center"><strong>A <code>#![no_std]</code> embedded bridge library for the Celestia IoT ecosystem</strong></p>
+<p align="center"><strong>One contract for sensors and gateways</strong></p>
 
 <div align="center">
 
@@ -221,12 +221,6 @@ public. The gate definitions live in [`.github/workflows/ci.yml`](./.github/work
 Each `docs/<language>/README.md` is a translation; the English README is the source of
 truth when they disagree.
 
-## License
-
-SySL-1.0 (Synthetic Source License) — see [LICENSE](./LICENSE).
-
----
-
 ## Provenance
 
 The crate's source modules were extracted from the
@@ -235,3 +229,7 @@ The crate's source modules were extracted from the
 小鉤晴) on 2026-10-21 by user ruling. The kernel keeps its freeze; this repository carries
 the bridge crates (wire / manifest / codec / hal / ansi) forward. The README, the package
 metadata, and the documentation were rewritten when the crate moved to its own repository.
+
+## License
+
+SySL-1.0 (Synthetic Source License) — see [LICENSE](./LICENSE).
