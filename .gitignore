@@ -5,3 +5,12 @@
 /celestia-devtools.just
 # mimosa security-scan state
 .mimosa/
+
+.DS_Store
+Thumbs.db
+*.bak
+*.orig
+*.rej
+*.swp
+*.log
+.env
